@@ -302,22 +302,26 @@ footer {
 angular.module('quizApp', ['ngAnimate'])
 .controller('QuizController', function($scope, $timeout){
   $scope.questions = [
+    { question: "¿Qué comando imprime en consola?", options: ["echo()", "print()", "console.log()", "write()"], answer: 1 },
     { question: "¿Qué es una variable?", options: ["Repositorio de información digital", "Espacio reservado en la memoria para almacenar información", "Un dato intangible de la memoria"], answer: 1 },
-    { question: "¿Qué tipo de dato es una lista en Python?", options: ["Mutable", "Inmutable", "Numérico", "Booleano"], answer: 0 },
+    { question: "¿Qué palabra clave maneja excepciones?", options: ["catch", "error", "try", "handle"], answer: 2 },
+    { question: "¿Cuál de las siguientes opciones es una caracteristica de una lista?", options: ["Mutable", "Inmutable", "Numérica", "Booleana"], answer: 0 },
     { question: "¿Cuál es la palabra clave para definir una función?", options: ["function", "def", "func", "lambda"], answer: 1 },
     { question: "¿Qué símbolo se usa para comentarios?", options: ["//", "#", "/* */", "--"], answer: 1 },
     { question: "¿Cuál es el resultado de 2**3?", options: ["6", "8", "9", "5"], answer: 1 },
     { question: "¿Qué estructura almacena pares clave-valor?", options: ["Lista", "Tupla", "Diccionario", "Set"], answer: 2 },
     { question: "¿Qué método agrega un elemento a una lista?", options: ["add()", "push()", "append()", "insert()"], answer: 2 },
-    { question: "¿Qué palabra clave se usa para bucles?", options: ["loop", "for", "iterate", "repeat"], answer: 1 },
+    { question: "¿Qué palabra clave se usa para bucles finitos?", options: ["loop", "for", "while", "repeat"], answer: 1 },
     { question: "¿Qué tipo es True?", options: ["int", "bool", "str", "float"], answer: 1 },
     { question: "¿Qué función convierte a entero?", options: ["int()", "str()", "float()", "bool()"], answer: 0 },
     { question: "¿Cómo se define una tupla?", options: ["[]", "{}", "()", "<>"], answer: 2 },
     { question: "¿Qué operador compara igualdad?", options: ["=", "==", "===", "!="], answer: 1 },
-    { question: "¿Qué método ordena una lista?", options: ["sort()", "order()", "sorted()", "arrange()"], answer: 0 },
-    { question: "¿Qué estructura no permite duplicados?", options: ["Lista", "Diccionario", "Set", "Tupla"], answer: 2 },
-    { question: "¿Qué palabra clave maneja excepciones?", options: ["catch", "error", "try", "handle"], answer: 2 },
-    { question: "¿Qué función imprime en consola?", options: ["echo()", "print()", "console.log()", "write()"], answer: 1 }
+    { question: "¿Qué es una librería?", options: ["Un conjunto de objetos para programar", "Un conjunto de clases de un ámbito en común", "Un conjunto de paquetes para desarrollar"], answer: 1},
+    { question: "¿Qué es una clase?", options: ["Un molde o plantilla que estructura las variables de la aplicación", "Un molde o plantilla que define los elementos de la clase", "Un molde o plantilla que define metodos y atributos"], answer: 2},
+    { question: "¿Qué es un objeto?", options: ["Un elemento de una clase", "Una instancia de una clase", "Una clase abstracta", "Un elemento abstracto"], answer: 1},
+    { question: "¿Qué es un método?", options: ["Una acción que puede realizar un objeto", "Una función que puede realizar un elemento"], answer: 0 },
+    { question: "¿Qué es un atributo?", options: ["Una característica o propiedad del objeto", "Una característica o propiedad del método del objeto", "Una característica o propiedad de la app"], answer: 0 },
+    { question: "¿Qué es una instancia?", options: ["El proceso de crear la app", "El proceso de crear un componente", "El proceso de crear un objeto"], answer: 2 }
   ];
 
   $scope.currentQuestionIndex = 0;
